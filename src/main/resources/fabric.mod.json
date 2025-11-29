@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "deathroad",
+  "version": "${version}",
+  "name": "DeathRoad",
+  "description": "",
+  "authors": [],
+  "contact": {},
+  "license": "All-Rights-Reserved",
+  "icon": "assets/deathroad/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "client": [
+      "io.github.bluenova.deathroad.client.DeathRoadClient"
+    ],
+    "main": [
+      "io.github.bluenova.deathroad.DeathRoad"
+    ]
+  },
+  "mixins": [
+    "deathroad.mixins.json",
+    {
+      "config": "deathroad.client.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
